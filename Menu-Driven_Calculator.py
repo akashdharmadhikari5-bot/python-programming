@@ -19,7 +19,7 @@ while True:
         break
 
     elif choice == 8:
-        print("\n--- Calculation History ---")
+        print("\n Calculation History ")
         if not history:
             print("No calculations yet.")
         else:
